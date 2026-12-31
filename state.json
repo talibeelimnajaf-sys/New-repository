@@ -197,12 +197,19 @@
   }
  },
  "last": {
-  "t": "2026-12-31T05:53+00:00",
+  "t": "2026-12-31T14:13+00:00",
   "name": "Muslim kids72",
   "subs": 182,
   "views": 98827,
-  "count": 168,
+  "count": 169,
   "videos": {
+   "pHjWHN2fPtU": {
+    "title": "بائیس رجب کو گھر میں کونڈے کیوں سجتے ہیں؟ | Koonday Niaz Imam Jafar Sadiq",
+    "tags": [],
+    "views": 1,
+    "likes": 0,
+    "comments": 0
+   },
    "12tNj_dqBfA": {
     "title": "حمزہ سے دوست کا کھلونا ٹوٹ گیا! پھر کیا ہوا؟ | Islamic Moral Story for Kids",
     "tags": [
@@ -216,8 +223,8 @@
      "Islamic Moral Story for Kids",
      "urdu moral story"
     ],
-    "views": 0,
-    "likes": 0,
+    "views": 7,
+    "likes": 1,
     "comments": 0
    },
    "q5CF7CSN-3k": {
@@ -234,15 +241,15 @@
      "Surah Nuh 71:10",
      "Islamic Moral Story for Kids"
     ],
-    "views": 0,
+    "views": 6,
     "likes": 0,
     "comments": 0
    },
    "pTtsBlZdxmY": {
     "title": "ملیکہ باہر جانے لگی، امی نے کیا کہا؟ | Islamic Moral Story for Kids",
     "tags": [],
-    "views": 17,
-    "likes": 1,
+    "views": 25,
+    "likes": 2,
     "comments": 0
    },
    "-kTkcR8PUQc": {
@@ -270,7 +277,7 @@
      "islamic stories for kids",
      "amanat story"
     ],
-    "views": 75,
+    "views": 79,
     "likes": 7,
     "comments": 0
    },
@@ -300,20 +307,55 @@
      "islamic video",
      "quran verse"
     ],
-    "views": 9,
+    "views": 11,
     "likes": 0,
     "comments": 0
    },
    "V2tVf4j9v3U": {
     "title": "ملیکہ نے امی کو اف کہا، پھر کیا ہوا؟ | Islamic Moral Story for Kids",
-    "tags": [],
+    "tags": [
+     "آخرت",
+     "اخلاقی کہانیاں",
+     "اسلامی کہانیاں",
+     "امی ابو",
+     "انسان دوستی",
+     "اچھے اعمال",
+     "بچوں کی تربیت",
+     "بچوں کی کہانیاں",
+     "خدا کا خوف",
+     "خیرات",
+     "سبق آموز کہانیاں",
+     "صحابہ کی کہانیاں",
+     "علم نافع",
+     "قرآن کی کہانیاں",
+     "ماں کی نصیحت",
+     "نیکی کا بدلہ",
+     "نیکیاں",
+     "گناہ"
+    ],
     "views": 9,
     "likes": 0,
     "comments": 0
    },
    "gTS6Ym1W59U": {
     "title": "مسجد کے جوتے بکھرے تھے، حمزہ نے کیا کیا؟ | Islamic Moral Story for Kids",
-    "tags": [],
+    "tags": [
+     "اخلاقی کہانی",
+     "اسلامی سبق",
+     "اسلامی کہانیاں",
+     "اچھے اخلاق",
+     "بچوں کی تربیت",
+     "بچوں کی تعلیم",
+     "بچوں کی کہانیاں",
+     "جوتے کہانی",
+     "حضرت حمزہ",
+     "حضرت حمزہؓ",
+     "دینی کہانیاں",
+     "سچی کہانیاں",
+     "مسجد آداب",
+     "مسجد کے جوتے",
+     "نیک کام"
+    ],
     "views": 16,
     "likes": 3,
     "comments": 0
@@ -384,33 +426,6 @@
     "views": 18,
     "likes": 3,
     "comments": 0
-   },
-   "m8qrOOEdsRc": {
-    "title": "مسجد میں حمزہ نے سلام کا جواب نہ دیا، بابا جی نے کیا کہا؟ | Islamic Moral Story for Kids",
-    "tags": [
-     "اخلاقی سبق",
-     "ادب سیکھیں",
-     "اسلام کی باتیں",
-     "اسلامی اقدار",
-     "اسلامی تعلیم",
-     "اسلامی کہانیاں",
-     "اچھی تربیت",
-     "بزرگوں کا ادب",
-     "بزرگوں کے اقوال",
-     "بچوں کی نصیحت",
-     "بچوں کی کہانیاں",
-     "بچوں کے لیے",
-     "حضرت حمزہ",
-     "حضرت حمزہ کا قصہ",
-     "دلچسپ کہانیاں",
-     "سلام کا جواب",
-     "مسجد اخلاق",
-     "مسجد میں رہنا",
-     "نیک عمل"
-    ],
-    "views": 5,
-    "likes": 1,
-    "comments": 0
    }
   }
  },
@@ -476,6 +491,7 @@
   "nmMlUdLBux0",
   "p2Np0KRAFQA",
   "p3_LOqRReM0",
+  "pHjWHN2fPtU",
   "pLCkPqUdEiA",
   "pMBzm5FqruI",
   "pTtsBlZdxmY",
